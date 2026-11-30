@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #070d18;
+    font-family: Tahoma;
+    color: white;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: #101c2d;
+    border: 1px solid #00e5ff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #00e5ff55;
+}
+
+header {
+    padding: 40px;
+    text-align: center;
+    background: linear-gradient(120deg, #102b40, #07111f);
+    border-bottom: 2px solid #00e5ff;
+}
+
+header h1 {
+    color: #00e5ff;
+    font-size: 34px;
+    text-shadow: 0 0 15px #00e5ff;
+}
+
+header h2 {
+    font-size: 18px;
+}
+
+header p {
+    color: #b8c7d9;
+}
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+}
+
+aside {
+    width: 40%;
+}
+
+.left {
+    width: 60%;
+}
+
+.box {
+    background: #18263a;
+    padding: 18px;
+    margin-bottom: 18px;
+    border: 1px solid #164e63;
+    border-right: 3px solid #00e5ff;
+    border-radius: 13px;
+    box-shadow: 0 0 12px #00e5ff33;
+}
+
+.box h3 {
+    color: #00e5ff;
+    border-bottom: 1px solid #345066;
+    padding-bottom: 10px;
+    text-shadow: 0 0 8px #00e5ff;
+}
+
+.box p {
+    color: #d0dce8;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.line {
+    height: 8px;
+    background: #34465b;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #00e5ff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px #00e5ff;
+}
+
+.html {
+    width: 80%;
+}
+
+.css {
+    width: 70%;
+}
+
+.office {
+    width: 75%;
+}
+
+.network {
+    width: 60%;
+}
+
+.project {
+    background: #0d1929;
+    border: 1px solid #00e5ff55;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 12px 0;
+}
+
+.project h4 {
+    color: #00e5ff;
+}
+
+footer {
+    text-align: center;
+    background: #07111f;
+    padding: 20px;
+    color: #00e5ff;
+    border-top: 1px solid #00e5ff;
+    text-shadow: 0 0 8px #00e5ff;
+}
+
+@media (max-width: 650px) {
+    main {
+        flex-direction: column;
+    }
+
+    aside, .left {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+
+@media print {
+    body {
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
